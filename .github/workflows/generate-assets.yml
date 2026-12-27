@@ -24,7 +24,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Generate Stats Card (Light)
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=bumuellp&show_icons=true&hide=stars,contribs&theme=default&hide_border=true
@@ -32,7 +32,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Stats Card (Dark)
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=bumuellp&show_icons=true&hide=stars,contribs&theme=github_dark&hide_border=true
@@ -40,7 +40,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Top Languages Card (Light)
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
           options: username=bumuellp&layout=compact&theme=default&hide_border=true
@@ -48,7 +48,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Top Languages Card (Dark)
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
           options: username=bumuellp&layout=compact&theme=github_dark&hide_border=true
