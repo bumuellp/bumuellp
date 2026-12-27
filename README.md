@@ -46,14 +46,14 @@
 ### 📊 GitHub Activity & Stats
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/bumuellp/bumuellp/assets/stats.svg" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/bumuellp/bumuellp/assets/top-langs.svg" alt="Top Languages" />
 </p>
 
 ### 🐍 Contribution Graph
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution grid snake animation" src="./profile/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bumuellp/bumuellp/assets/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bumuellp/bumuellp/assets/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/bumuellp/bumuellp/assets/github-contribution-grid-snake.svg">
 </picture>

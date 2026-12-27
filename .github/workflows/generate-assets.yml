@@ -5,24 +5,30 @@ name: Generate Profile Assets
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/generate-assets.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 
 jobs:
   generate-assets:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Checkout Code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-
       - name: Generate Stats Card
         uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21 # v2.1.0
         with:
           card: stats
           options: username=bumuellp&show_icons=true&theme=github_dark&hide_border=true
-          path: profile/stats.svg
+          path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Top Languages Card
@@ -30,7 +36,7 @@ jobs:
         with:
           card: top-langs
           options: username=bumuellp&layout=compact&theme=github_dark&hide_border=true
-          path: profile/top-langs.svg
+          path: dist/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Contribution Snake
@@ -38,13 +44,14 @@ jobs:
         with:
           github_user_name: bumuellp
           outputs: |
-            profile/github-contribution-grid-snake.svg
-            profile/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Commit & Push Assets
-        uses: EndBug/add-and-commit@cc9c08ba6c8df3b93a8f2db63e89b98368ae2ae8 # v11.1.1
+      - name: Push Assets to Branch
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
-          author_name: "github-actions[bot]"
-          author_email: "github-actions[bot]@users.noreply.github.com"
-          message: "chore: update profile SVG assets [skip ci]"
-          add: "profile"
+          target_branch: assets
+          build_dir: dist
+          commit_message: "chore: update profile SVG assets [skip ci]"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
