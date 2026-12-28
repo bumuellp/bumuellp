@@ -28,6 +28,7 @@ Mostly built for my own setups and experiments, all loosely themed around _bum_:
 | **Cloud & Infrastructure** | [`tofu-bum`](https://github.com/bumuellp/tofu-bum) (OpenTofu/Terraform modules) · [`helm-or-bum`](https://github.com/bumuellp/helm-or-bum) (Helm charts) · [`bumsible`](https://github.com/bumuellp/bumsible) (Ansible collection) · [`bum-in-a-box`](https://github.com/bumuellp/bum-in-a-box) (container images)                              |
 | **DevEx & Automation**     | [`boilerbum`](https://github.com/bumuellp/boilerbum) (starter template) · [`lights-camera-bum-action`](https://github.com/bumuellp/lights-camera-bum-action) (reusable GitHub Actions) · [`cabumtain-hook`](https://github.com/bumuellp/cabumtain-hook) (pre-commit hooks) · [`bumdots`](https://github.com/bumuellp/bumdots) (public dotfiles) |
 | **Side Projects & Notes**  | [`mine-your-own-bum`](https://github.com/bumuellp/mine-your-own-bum) (on-demand Hetzner Minecraft infra in OpenTofu & Rust) · [`odd-even-bum`](https://github.com/bumuellp/odd-even-bum) (sorting network visualizer) · [`bum-scrolling`](https://github.com/bumuellp/bum-scrolling) (public notes & cheat sheets)                              |
+| **Archive**                | [`bum-compose-ai-homelab-archive`](https://github.com/bumuellp/bum-compose-ai-homelab-archive) (retired homelab setup with deploy scripts, Docker Compose, and Podman across a homeserver and public VPS over WireGuard)                                                                                                                        |
 
 ---
 
